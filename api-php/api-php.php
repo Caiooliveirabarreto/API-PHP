@@ -7,7 +7,7 @@
 
     $arquivo = 'usuarios.json';
 
-    if (file_exists($arquivo)) {
+    if (!file_exists($arquivo)) {
         file_put_contents($arquivo, json_encode([], JSON_PRETTY_PRINT | JSON_UNESCAPED_UNICODE)); 
     }
 
@@ -37,9 +37,9 @@
         case 'POST':
             // echo 'Requisição POST';
             $dados = json_decode(file_get_contents('php://input'), true);
-            if (!isset( $dados['nome']) || !isset( $dados['email'])) {
+            if (!isset( $dados['id']) || !isset( $dados['nome']) || !isset( $dados['email'])) {
                 http_response_code(400);
-                echo json_encode(['Error' => 'Dados incompletos'], JSON_UNESCAPED_UNICODE);
+                echo json_encode(['Erro' => 'Dados incompletos'], JSON_UNESCAPED_UNICODE);
                 exit;
             }
             // print_r($dados);

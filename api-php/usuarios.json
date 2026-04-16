@@ -1,12 +1,17 @@
 [
-  {
-    "id": 1,
-    "nome": "Maria Souza",
-    "email": "maria@email.com"
-  },
-  {
-    "id": 2,
-    "nome": "João Silva",
-    "email": "joao@email.com"
-  }
+    {
+        "id": 1,
+        "nome": "Maria Souza",
+        "email": "maria@email.com"
+    },
+    {
+        "id": 2,
+        "nome": "João Silva",
+        "email": "joao@email.com"
+    },
+    {
+        "id": 3,
+        "nome": "Anderson",
+        "email": "Anderson@email.com"
+    }
 ]
